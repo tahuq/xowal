@@ -1,0 +1,4 @@
+[project]
+name = "xowal"
+version = "0.1.0"
+description = "Collate order checks for locale identifiers (python, single file, no dependencies)"
